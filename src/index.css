@@ -1,9 +1,0 @@
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap');
-*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
-:root{--accent:#F59E0B;--accent-d:#D97706;--accent-glow:rgba(245,158,11,0.15);--dark:#0C0A08;--surface:#161210;--white:#FAF5EF;--gray:#7A6F63;--text:#9A8E80}
-html{scroll-behavior:smooth}
-body{font-family:'Outfit',sans-serif;background:var(--dark);color:var(--text);overflow-x:hidden;-webkit-font-smoothing:antialiased}
-h1,h2,h3,h4{color:var(--white)}
-a{text-decoration:none;color:inherit}
-.sp{padding:80px 24px}
-.mx{max-width:1000px;margin:0 auto}
